@@ -37,9 +37,21 @@ This Wiki provides additional context for each section, helping readers grasp th
 ## How to Use This Repository
 This repository can be a useful reference for:
 
-### Students and Beginners: Get a clear, organized resource for learning Verilog syntax, concepts, and coding practices.  
-### HDLBits Users: Reference solutions and explanations to deepen understanding.  
-### Professionals: Brush up on Verilog basics and advanced techniques through examples.  
+Students and Beginners: Get a clear, organized resource for learning Verilog syntax, concepts, and coding practices.  
+HDLBits Users: Reference solutions and explanations to deepen understanding.  
+Professionals: Brush up on Verilog basics and advanced techniques through examples.  
 
 Each file in the repository includes code comments and, where necessary, explanations to highlight important Verilog principles and best practices. The code is well-organized with naming conventions that match HDLBits exercises, making it easy to navigate and cross-reference with the platform.
+
+## Getting Started
+To begin, clone this repository  and explore the solutions in each folder or just copy the code and run it HDLBits compiler-editor . Each solution is numbered and titled according to the corresponding HDLBits exercise for easy lookup.  
+
+If you're new to Verilog, start with the Getting Started section for basic concepts and gradually progress to more complex modules and circuits.  
+
+Try solving the questions first by yourself and then refer to the solution.
+
+## Contributing
+If you would like to contribute by improving the documentation, suggesting optimizations, or adding explanations, feel free to submit a pull request.
+
+This Wiki will continue to expand as more solutions and topics are added to the repository. Happy coding!!! 
 
