@@ -5,3 +5,31 @@ Welcome to the HDLBits Solutions Wiki! This repository documents solutions to ex
 The HDLBits Solutions repository is structured to reflect different topics and categories of Verilog programming as presented on HDLBits. Each solution file is documented with explanations, code comments, and insights to facilitate understanding of fundamental Verilog concepts, such as combinational and sequential logic, module hierarchy, and the use of different operators.
 
 This Wiki provides additional context for each section, helping readers grasp the practical application of Verilog for digital design.
+
+## Repository Structure
+
+1. Getting Started  
+2. Verilog Language  
+   2.1 Basics  
+   2.2 Vectors  
+   2.3 Modules: Hierarchy  
+   2.4 Procedures  
+   2.5 More Verilog Features  
+3. Circuits  
+   3.1 Combinational Logic  
+      3.1.1 Basic Gates  
+      3.1.2 Multiplexers  
+      3.1.3 Arithmetic Circuits  
+      3.1.4 Karnaugh Map to Circuit  
+   3.2 Sequential Logic  
+      3.2.1 Latches and Flip-Flops  
+      3.2.2 Counters  
+      3.2.3 Shift Registers  
+      3.2.4 More Circuits  
+      3.2.5 Finite State Machines  
+   3.3 Building Larger Circuits  
+4. Verification: Reading Simulations  
+   4.1 Finding bugs in code  
+   4.2 Build a circuit from a simulation waveform  
+5. Verification: Writing Testbenches  
+6. CS450  
