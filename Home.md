@@ -33,3 +33,12 @@ This Wiki provides additional context for each section, helping readers grasp th
    4.2 Build a circuit from a simulation waveform  
 5. Verification: Writing Testbenches  
 6. CS450  
+
+## How to Use This Repository
+This repository can be a useful reference for:
+
+Students and Beginners: Get a clear, organized resource for learning Verilog syntax, concepts, and coding practices.
+HDLBits Users: Reference solutions and explanations to deepen understanding.
+Professionals: Brush up on Verilog basics and advanced techniques through examples.
+Each file in the repository includes code comments and, where necessary, explanations to highlight important Verilog principles and best practices. The code is well-organized with naming conventions that match HDLBits exercises, making it easy to navigate and cross-reference with the platform.
+
